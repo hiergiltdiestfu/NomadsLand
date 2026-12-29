@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NP_Nomadism_NomadsFence.label>Nomadenzaun</NP_Nomadism_NomadsFence.label>
+  <NP_Nomadism_NomadsFence.description>Ein sehr leichter Weidezaun aus verflochtenen Stöcken und Zweigen. Damit lässt sich in kurzer Zeit ein provisorisches Gehege errichten. Er bietet kaum Deckung und ist wenig stabil, aber für ein paar Nächte fühlen sich deine Tiere hier wohl.</NP_Nomadism_NomadsFence.description>
+  <NP_Nomadism_FenceGate.label>Nomadenzauntor</NP_Nomadism_FenceGate.label>
+  <NP_Nomadism_FenceGate.description>Ein einfaches Tor aus Stöcken, Zweigen und Schnur. Es ist schnell gebaut, bietet aber kaum Deckung und geht leicht kaputt.</NP_Nomadism_FenceGate.description>
+  <NP_Nomadism_PenMarker.label>Gehegemarkierung der Nomaden</NP_Nomadism_PenMarker.label>
+  <NP_Nomadism_PenMarker.description>Ein einfacher Pfosten aus Zweigen mit einem Schild, das ein Tiergehege kennzeichnet. Stelle ihn in einem Bereich auf, der von Zäunen, Barrikaden, Mauern oder Türen umschlossen ist. An jeder Markierung kannst du festlegen, welche Tiere dort leben sollen. Tierpfleger bringen die Tiere dann in ein passendes Gehege.</NP_Nomadism_PenMarker.description>
+</LanguageData>

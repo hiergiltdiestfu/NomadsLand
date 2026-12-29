@@ -13,12 +13,12 @@ namespace NP_Nomadism
             float settlementAge = this.AgeOfSettlementInDays(p);
             if (settlementAge >= SettledTooLongLevelMaxInDays)
             {
-                return base.PostProcessLabel(p, label) + " (desperately)";
+                return "NP_Nomadism_NomadDesperate".Translate(base.PostProcessLabel(p, label));
             }
 
             if (settlementAge >= SettledTooLongLevel2InDays)
             {
-                return base.PostProcessLabel(p, label) + " (uncomfortably)";
+                return "NP_Nomadism_NomadRestless".Translate(base.PostProcessLabel(p, label));
             }
 
             if (settlementAge >= SettledTooLongLevel1InDays)
@@ -28,10 +28,10 @@ namespace NP_Nomadism
 
             if (settlementAge < 0)
             {
-                return "Happy on the road";
+                return "NP_Nomadism_NomadTravelling".Translate();
             }
 
-            return "Happy on the road (afterglow)";
+            return "NP_Nomadism_NomadArrived".Translate();
         }
 
         public override string PostProcessDescription(Pawn p, string description)
@@ -40,12 +40,12 @@ namespace NP_Nomadism
 
             if (settlementAge < 0)
             {
-                return "So glad to be on the road again. Hope we get to see more of the world, and don't stay put for so long next time we need to rest.";
+                return "NP_Nomadism_NomadTravellingDesc".Translate();
             }
 
             if (settlementAge < SettledTooLongLevel1InDays)
             {
-                return "I still feel kind of elated from my time on the road.";
+                return "NP_Nomadism_NomadArrivedDesc".Translate();
             }
 
             return base.PostProcessDescription(p, description);
@@ -125,12 +125,12 @@ namespace NP_Nomadism
             float settlementAge = this.AgeOfSettlementInDays(p);
             if (settlementAge >= SettledLongEnoughLevelMaxInDays)
             {
-                return base.PostProcessLabel(p, label) + " (fully at peace)";
+                return "NP_Nomadism_SettlerAtPeace".Translate(base.PostProcessLabel(p, label));
             }
 
             if (settlementAge >= SettledLongEnoughLevel2InDays)
             {
-                return base.PostProcessLabel(p, label) + " (comfortable)";
+                return "NP_Nomadism_SettlerComfortable".Translate(base.PostProcessLabel(p, label));
             }
 
             if (settlementAge >= SettledLongEnoughLevel1InDays)
@@ -140,10 +140,10 @@ namespace NP_Nomadism
 
             if (settlementAge < 0)
             {
-                return "Uprooted";
+                return "NP_Nomadism_SettlerTravelling".Translate();
             }
             
-            return "Uprooted (aftermath)";
+            return "NP_Nomadism_SettlerArrived".Translate();
         }
 
         public override string PostProcessDescription(Pawn p, string description)
@@ -152,12 +152,12 @@ namespace NP_Nomadism
 
             if (settlementAge < 0)
             {
-                return "I feel lost and uprooted. Hope we find a spot to rest and settle down soon.";
+                return "NP_Nomadism_SettlerTravellingDesc".Translate();
             }
 
             if (settlementAge < SettledLongEnoughLevel1InDays)
             {
-                return "I still feel lost from my time on the road. Hope we can stay here for now.";
+                return "NP_Nomadism_SettlerArrivedDesc".Translate();
             }
 
             return base.PostProcessDescription(p, description);

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NP_Nomadism_NomadicTrait.degreeDatas.0.label>Nomadisch</NP_Nomadism_NomadicTrait.degreeDatas.0.label>
+  <NP_Nomadism_NomadicTrait.degreeDatas.0.description>[PAWN_nameDef] wird unruhig, wenn [PAWN_pronoun] zu lange an einem Ort bleibt. Am liebsten bricht [PAWN_pronoun] bald wieder auf und sucht sich für ein paar Tage einen neuen Rastplatz.</NP_Nomadism_NomadicTrait.degreeDatas.0.description>
+  <NP_Nomadism_SedentaryTrait.degreeDatas.0.label>Sesshaft</NP_Nomadism_SedentaryTrait.degreeDatas.0.label>
+  <NP_Nomadism_SedentaryTrait.degreeDatas.0.description>[PAWN_nameDef] fühlt sich an einem festen Wohnort wohl. Häufige Aufbrüche bringen [PAWN_objective] aus der Ruhe. Statt umherzuziehen, genießt [PAWN_pronoun] lieber das beschauliche Dorfleben.</NP_Nomadism_SedentaryTrait.degreeDatas.0.description>
+</LanguageData>

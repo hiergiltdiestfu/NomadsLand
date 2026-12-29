@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NP_Nomadism_NomadDesperate>{0} (verzweifelt)</NP_Nomadism_NomadDesperate>
+  <NP_Nomadism_NomadRestless>{0} (unruhig)</NP_Nomadism_NomadRestless>
+  <NP_Nomadism_NomadTravelling>Unterwegs und glücklich</NP_Nomadism_NomadTravelling>
+  <NP_Nomadism_NomadArrived>Unterwegs und glücklich (Nachwirkung)</NP_Nomadism_NomadArrived>
+  <NP_Nomadism_NomadTravellingDesc>Wie schön, endlich wieder unterwegs zu sein! Hoffentlich sehen wir noch mehr von der Welt und bleiben bei der nächsten Rast nicht wieder so lange an einem Ort.</NP_Nomadism_NomadTravellingDesc>
+  <NP_Nomadism_NomadArrivedDesc>Die Freude an der Reise klingt noch in mir nach.</NP_Nomadism_NomadArrivedDesc>
+  <NP_Nomadism_SettlerAtPeace>{0} (vollkommen zufrieden)</NP_Nomadism_SettlerAtPeace>
+  <NP_Nomadism_SettlerComfortable>{0} (behaglich)</NP_Nomadism_SettlerComfortable>
+  <NP_Nomadism_SettlerTravelling>Entwurzelt</NP_Nomadism_SettlerTravelling>
+  <NP_Nomadism_SettlerArrived>Entwurzelt (Nachwirkung)</NP_Nomadism_SettlerArrived>
+  <NP_Nomadism_SettlerTravellingDesc>Ich fühle mich verloren und entwurzelt. Hoffentlich finden wir bald einen Ort, an dem wir uns niederlassen können.</NP_Nomadism_SettlerTravellingDesc>
+  <NP_Nomadism_SettlerArrivedDesc>Ich fühle mich nach der Reise immer noch verloren. Hoffentlich können wir erst einmal hierbleiben.</NP_Nomadism_SettlerArrivedDesc>
+</LanguageData>

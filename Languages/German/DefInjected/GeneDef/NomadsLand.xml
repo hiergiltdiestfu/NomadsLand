@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NP_Nomadic.label>von Natur aus nomadisch</NP_Nomadic.label>
+  <NP_Nomadic.labelShortAdj>nomadisch</NP_Nomadic.labelShortAdj>
+  <NP_Nomadic.description>Die Träger dieses Gens stammen von den alten Nomadenstämmen ab, die einst durch die Welt zogen.</NP_Nomadic.description>
+  <NP_Sedentary.label>von Natur aus sesshaft</NP_Sedentary.label>
+  <NP_Sedentary.labelShortAdj>sesshaft</NP_Sedentary.labelShortAdj>
+  <NP_Sedentary.description>Die Träger dieses Gens stammen aus einer langen Reihe von Siedlern und fühlen sich zu Hause am wohlsten.</NP_Sedentary.description>
+</LanguageData>

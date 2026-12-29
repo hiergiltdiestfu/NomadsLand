@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NP_Nomadism_NomadsTribe.label>Nomadenstamm</NP_Nomadism_NomadsTribe.label>
+  <NP_Nomadism_NomadsTribe.description>Eine Gruppe umherziehender Nomaden.</NP_Nomadism_NomadsTribe.description>
+  <NP_Nomadism_NomadsTribe.pawnSingular>Nomade</NP_Nomadism_NomadsTribe.pawnSingular>
+  <NP_Nomadism_NomadsTribe.pawnsPlural>Nomaden</NP_Nomadism_NomadsTribe.pawnsPlural>
+  <NP_Nomadism_SettlersTribe.label>Siedlerstamm</NP_Nomadism_SettlersTribe.label>
+  <NP_Nomadism_SettlersTribe.description>Eine Gruppe von Siedlern.</NP_Nomadism_SettlersTribe.description>
+  <NP_Nomadism_SettlersTribe.pawnSingular>Siedler</NP_Nomadism_SettlersTribe.pawnSingular>
+  <NP_Nomadism_SettlersTribe.pawnsPlural>Siedler</NP_Nomadism_SettlersTribe.pawnsPlural>
+</LanguageData>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <NP_Nomadism_NomadDesperate>{0} (desperately)</NP_Nomadism_NomadDesperate>
+  <NP_Nomadism_NomadRestless>{0} (uncomfortably)</NP_Nomadism_NomadRestless>
+  <NP_Nomadism_NomadTravelling>Happy on the road</NP_Nomadism_NomadTravelling>
+  <NP_Nomadism_NomadArrived>Happy on the road (afterglow)</NP_Nomadism_NomadArrived>
+  <NP_Nomadism_NomadTravellingDesc>So glad to be on the road again. Hope we get to see more of the world, and don't stay put for so long next time we need to rest.</NP_Nomadism_NomadTravellingDesc>
+  <NP_Nomadism_NomadArrivedDesc>I still feel kind of elated from my time on the road.</NP_Nomadism_NomadArrivedDesc>
+  <NP_Nomadism_SettlerAtPeace>{0} (fully at peace)</NP_Nomadism_SettlerAtPeace>
+  <NP_Nomadism_SettlerComfortable>{0} (comfortable)</NP_Nomadism_SettlerComfortable>
+  <NP_Nomadism_SettlerTravelling>Uprooted</NP_Nomadism_SettlerTravelling>
+  <NP_Nomadism_SettlerArrived>Uprooted (aftermath)</NP_Nomadism_SettlerArrived>
+  <NP_Nomadism_SettlerTravellingDesc>I feel lost and uprooted. Hope we find a spot to rest and settle down soon.</NP_Nomadism_SettlerTravellingDesc>
+  <NP_Nomadism_SettlerArrivedDesc>I still feel lost from my time on the road. Hope we can stay here for now.</NP_Nomadism_SettlerArrivedDesc>
+</LanguageData>
